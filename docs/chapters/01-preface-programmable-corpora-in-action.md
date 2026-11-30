@@ -35,7 +35,7 @@ This preface introduces the purpose and scope of the Textbook. The five chapters
 The Textbook is intended for advanced BA and MA students, including Humanities students with little or no background in Digital Humanities. Researchers and independent learners may use it for self-study. Lecturers and trainers can adapt individual chapters for a seminar or workshop. These audiences are also described in our DHd 2027 abstract, *Das DraCor Textbook: Programmable Corpora Lehren und Lernen* (forthcoming) {cite:p}`rojascastrodracor2027`.
 
 ```{figure} ../images/preface/target-audience.png
-:alt: Diagram showing the audiences for the DraCor Textbook, including BA and MA students, researchers, independent learners, lecturers and trainers.
+:alt: Diagram showing the target audience of the DraCor Textbook
 :width: 90%
 
 The DraCor Textbook supports self-study and classroom teaching, including courses for advanced BA and MA students.
@@ -70,7 +70,7 @@ The following examples show what you can do with DraCor as you work through the 
 - [Chapter 2](02-corpus-building-in-dracor.md) covers **building a drama corpus:** collecting, preparing and adapting dramatic texts for a reusable and openly maintained corpus;
 - [Chapter 3](03-tei-encoding-preparing-texts-for-programmable-corpora.md) covers **preparing texts in TEI/XML:** encoding the structure and features of dramatic texts according to the DraCor schema, using manual and semi-automatic workflows;
 - [Chapter 4](04-front-end-navigating-dracor.md) covers **exploring corpora and plays through the front-end:** navigating corpus overviews and pages of individual plays, interpreting network visualisations and speech-distribution views, contextualising observations in the full-text view and retrieving available data layers;
-- [Chapter 5](05-api-working-with-dracor-programmatically.md) covers **working with DraCor programmatically:** using the interactive API documentation and Python to retrieve texts, metadata, character information and derived metrics, and to extend analysis from individual plays to complete corpora. [Appendix A, Running the Textbook as an Interactive Notebook](../appendix/running-the-textbook-as-an-interactive-notebook.md) explains how to open it in your browser and run the code.
+- [Chapter 5](05-api-working-with-dracor-programmatically.md) covers **working with DraCor programmatically:** using the interactive API documentation and Python to retrieve texts, metadata, character information and derived metrics, and to extend analysis from individual plays to complete corpora. [Appendix A, Running the Textbook as an Interactive Notebook](../appendix/running-the-textbook-as-an-interactive-notebook.md) explains how to open it in your browser and run the code;
 - [Chapter 6](06-dracor-in-the-context-of-research-infrastructures.md) covers **working with DraCor as a research infrastructure:** understanding how its components interact and using Docker to run a local instance for custom corpora, controlled data versions and reproducible research.
 
 Together, these use cases guide learners from the preparation of structured textual data to its exploration, programmatic analysis and reproducible deployment. Each chapter also identifies the modelling choices, data dependencies and technical limitations relevant to its workflow.
@@ -79,17 +79,13 @@ Together, these use cases guide learners from the preparation of structured text
 
 We welcome suggestions for corrections, examples and teaching activities. Readers may [open an issue on GitHub](https://github.com/dracor-org/dracor-textbook/issues/new/choose) or share their experiences of teaching and learning with DraCor through the [DraCor Blog](https://blog.dracor.org/) {cite:p}`dracor2026-presentdracor`.
 
-## 7. Use of AI in the DraCor Textbook
+## 7. AI Use Declaration For This Textbook
 
-Each chapter includes an AI Use Declaration. Across the Textbook, Antonio Rojas Castro used Codex in ChatGPT Work Mode, based on OpenAI’s GPT‑6 to support revision and editorial work, including reviewing wording and suggesting edits in response to feedback. Ingo Börner used used Claude Code (Anthropic, Claude Opus 5.5) for the following tasks:
+Each chapter includes an AI Use Declaration that describes how its authors used AI. In this section, we provide details on AI usage across chapters, especially on AI-supported editorial and technical work on the Textbook as a whole.
 
-- configuring Jupyter Book, bibliography formatting, the EPUB edition and its cover, and the workflow for attaching the EPUB to releases
-- building the Textbook, checking links, testing code examples against the DraCor API and checking statements against the DraCor documentation
-- checking bibliography entries, DOIs and software metadata
-- transcribing handwritten review notes and drafting GitHub issues, comments and pull request descriptions, labelled “Drafted with Claude Opus 5.5” or “Generated with Claude Code”
-- preparing citation metadata, the licence file and repository contribution guidelines
+Antonio Rojas Castro used Codex in ChatGPT Work Mode (GPT‑6, OpenAI) to suggest edits across the Textbook in response to reviewers’ comments. He also used it to document the editorial team’s decisions in the GitHub Wiki of the project. Ingo Börner used Claude Code (Claude Opus 5.5, Anthropic) for the following tasks: configuring Jupyter Book, bibliography formatting, the EPUB edition and its cover, and the workflow for attaching the EPUB to releases; building the Textbook, checking links, testing code examples against the DraCor API and checking statements against the DraCor documentation; checking bibliography entries, DOIs and software metadata; transcribing handwritten review notes and drafting GitHub issues, comments and pull request descriptions, labelled “Drafted with Claude Opus 5.5” or “Generated with Claude Code”; preparing citation metadata, the licence file and repository contribution guidelines.
 
-A member of the editorial team reviewed and approved each change before merging it. The authors and editors take responsibility for the content.
+A member of the editorial team reviewed and approved each change before merging it. The authors and editors take responsibility for the content. Overall, the AI-supported editorial work on the aspects stated above complemented the human review process. Moreover, some members of the Textbook editorial team also reviewed and revised the DraCor Textbook chapters and components without AI-support. The Textbook, thus, brings together different working modes, always reflecting and declaring AI use.
 
 ## 8. Author Contributions
 
@@ -97,7 +93,7 @@ Antonio Rojas Castro: Writing – original draft, Writing – review & editing.
 
 ## 9. AI Use Declaration
 
-The author used Codex in ChatGPT Work Mode (OpenAI, GPT‑6) to help revise this Preface and takes responsibility for the final text.
+Antonio Rojas Castro used Codex in ChatGPT Work Mode (GPT‑6, OpenAI) to revise this chapter.
 
 ## 10. References
 
