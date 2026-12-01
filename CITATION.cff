@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use the DraCor Textbook, please cite it as below."
 title: "DraCor Textbook"
+doi: "10.5281/zenodo.24711687"
 abstract: >-
   The DraCor Textbook is a curated, pedagogically structured Open Educational
   Resource (OER) for working with the programmable drama corpora of DraCor.
