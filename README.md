@@ -1,5 +1,7 @@
 # DraCor Textbook
 
+[![DOI](https://zenodo.org/badge/github/1045628020.svg)](https://doi.org/10.5281/zenodo.24711687)
+
 The DraCor Textbook is a curated, pedagogically structured Open Educational Resource (OER) developed by the DraCorOS team. It complements (rather than replaces) the community-driven DraCor Notebooks by offering a coherent learning path for working with DraCor’s programmable drama corpora.
 
 The textbook is published as a Jupyter Book website (GitHub Pages) and is under active development.
