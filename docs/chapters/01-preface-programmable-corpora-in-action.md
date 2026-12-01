@@ -93,7 +93,7 @@ Antonio Rojas Castro: Writing – original draft, Writing – review & editing.
 
 ## 9. AI Use Declaration
 
-Antonio Rojas Castro used Codex in ChatGPT Work Mode (GPT‑6, OpenAI) to revise this chapter.
+Antonio Rojas Castro used Codex in ChatGPT Work Mode (GPT‑6, OpenAI) to revise partially this chapter. The author reviewed, revised and approved the final text. No AI-generated output was used without human revision.
 
 ## 10. References
 
