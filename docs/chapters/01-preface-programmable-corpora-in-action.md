@@ -14,8 +14,7 @@ license: "CC BY 4.0"
 
 ```{admonition} Chapter metadata
 :class: tip
-**Author:** Antonio Rojas Castro  
-**Version:** 0.7 (2026-11-26)  
+**Author:** Antonio Rojas Castro   
 **Review status:** reviewed  
 **Reviewers:** Frank Fischer; Julia Jennifer Beine; Ingo Börner
 ```
@@ -87,13 +86,13 @@ Antonio Rojas Castro used Codex in ChatGPT Work Mode (GPT‑6, OpenAI) to sugges
 
 A member of the editorial team reviewed and approved each change before merging it. The authors and editors take responsibility for the content. Overall, the AI-supported editorial work on the aspects stated above complemented the human review process. Moreover, some members of the Textbook editorial team also reviewed and revised the DraCor Textbook chapters and components without AI-support. The Textbook, thus, brings together different working modes, always reflecting and declaring AI use.
 
-## 8. Author Contributions
-
-Antonio Rojas Castro: Writing – original draft, Writing – review & editing.
-
-## 9. AI Use Declaration
+## 8. AI Use Declaration For This Chapter
 
 Antonio Rojas Castro used Codex in ChatGPT Work Mode (GPT‑6, OpenAI) to revise partially this chapter. The author reviewed, revised and approved the final text. No AI-generated output was used without human revision.
+
+## 9. Author Contributions
+
+Antonio Rojas Castro: Writing – original draft, Writing – review & editing.
 
 ## 10. References
 
