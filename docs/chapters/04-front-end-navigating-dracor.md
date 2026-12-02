@@ -17,7 +17,6 @@ license: "CC BY 4.0"
 :class: tip
 
 **Author:** Antonio Rojas Castro   
-**Version:** 0.7 (2026-11-25)  
 **Review status:** Revised  
 **Reviewers:** Julia Jennifer Beine; Frank Fischer
 ```
