@@ -46,6 +46,18 @@
       "id": "10.13039/501100000780::101129751"
     }
   ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/dracor-org/dracor-textbook/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://textbook.dracor.org/",
+      "relation": "isSourceOf",
+      "resource_type": "publication-book"
+    }
+  ],
   "communities": [
     {
       "identifier": "dracor"
