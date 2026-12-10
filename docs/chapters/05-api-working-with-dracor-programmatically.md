@@ -26,7 +26,6 @@ license: "CC BY 4.0"
 :class: tip
 
 **Authors:** Ingo Börner  
-**Version:** 0.3 (2026-11-10)  
 **Review status:** Revised       
 **Reviewers:** Antonio Rojas Castro; Julia Jennifer Beine; Frank Fischer  
 ```
