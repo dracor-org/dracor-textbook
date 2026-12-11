@@ -18,7 +18,6 @@ licence link: "https://creativecommons.org/licenses/by/4.0/"
 :class: tip    
 
 **Authors:** Daniil Skorinkin; Julia Jennifer Beine       
-**Version:** 0.5 (2026-11-22)      
 **Review status:** revised         
 **Reviewers:** Antonio Rojas Castro; Frank Fischer     
 ```

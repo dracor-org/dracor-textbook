@@ -16,8 +16,7 @@ licence link: "https://creativecommons.org/licenses/by/4.0/"
 
 ```{admonition} Chapter metadata
 :class: tip           
-**Authors:** Julia Jennifer Beine; Daniil Skorinkin      
-**Version:** 0.5 (2026-11-23)      
+**Authors:** Julia Jennifer Beine; Daniil Skorinkin           
 **Review status:** revised      
 **Reviewers:** Antonio Rojas Castro; Frank Fischer
 ```

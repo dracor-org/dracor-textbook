@@ -16,8 +16,7 @@ license: "CC BY 4.0"
 ```{admonition} Chapter metadata
 :class: tip
 
-**Author:** Ingo Börner  
-**Version:** 0.3 (2026-11-10)  
+**Author:** Ingo Börner   
 **Review status:** Revised  
 **Reviewers:** Antonio Rojas Castro; Frank Fischer  
 ```
