@@ -2,7 +2,7 @@
   "title": "DraCor Textbook",
   "upload_type": "publication",
   "publication_type": "book",
-  "description": "<p>The DraCor Textbook is a curated, pedagogically structured Open Educational Resource (OER) for working with the programmable drama corpora of DraCor. This book covers corpus building, TEI encoding, the DraCor front-end, the DraCor API and the DraCor infrastructure.</p><p>The DraCor Textbook was developed as part of DraCorOS, a project funded through the OSCARS cascading grants.</p><p>Online edition: <a href=\"https://textbook.dracor.org/\">https://textbook.dracor.org/</a></p>",
+  "description": "<p>The DraCor Textbook is a curated, pedagogically structured Open Educational Resource (OER) for working with the Programmable Corpora of DraCor. This Textbook covers corpus building, TEI encoding, the DraCor front-end, the DraCor API, and the DraCor infrastructure.</p><p>The DraCor Textbook was developed as part of DraCorOS, a project funded through the OSCARS cascading grants.</p><p>Online edition: <a href=\"https://textbook.dracor.org/\">https://textbook.dracor.org/</a></p>",
   "creators": [
     {
       "name": "Rojas Castro, Antonio",
@@ -33,10 +33,10 @@
   "license": "cc-by-4.0",
   "keywords": [
     "DraCor",
-    "programmable corpora",
+    "Programmable Corpora",
     "drama",
-    "computational literary studies",
-    "open educational resource",
+    "Computational Literary Studies",
+    "Open Educational Resource",
     "TEI"
   ],
   "language": "eng",
@@ -44,6 +44,18 @@
   "grants": [
     {
       "id": "10.13039/501100000780::101129751"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/dracor-org/dracor-textbook/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://textbook.dracor.org/",
+      "relation": "isSourceOf",
+      "resource_type": "publication-book"
     }
   ],
   "communities": [
