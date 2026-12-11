@@ -1,15 +1,3 @@
----
-title: "Preface: Programmable Corpora in Action"
-myst:
-  substitutions:
-   chap_title: "Preface"
-authors: "Antonio Rojas Castro"
-date: "2026-11-26"
-description: "This preface introduces the DraCor Textbook as an Open Educational Resource (OER), explains the concept of Programmable Corpora, outlines its target audiences and learning scenarios and presents the main ways in which the Textbook can be used for self-study and lecturer-guided teaching."
-keywords: ["DraCor Textbook", "Programmable Corpora", "Open Educational Resource", "active learning", "self-study", "Digital Humanities"]
-license: "CC BY 4.0"
----
-
 # Preface: Programmable Corpora in Action
 
 ```{admonition} Chapter metadata

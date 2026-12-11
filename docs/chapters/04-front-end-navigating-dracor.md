@@ -1,16 +1,3 @@
----
-title: "Front-end: Navigating DraCor"
-myst:
-  substitutions:
-    chap_title: "Front-end"
-author: "Antonio Rojas Castro"
-date: "2026-04-09"
-description: "This chapter explains how to use the DraCor front-end from the homepage to corpora and individual plays, with a tab-by-tab guide to Network, Speech distribution, Full text, Downloads and Tools."
-keywords: ["DraCor", "front-end", "play page", "corpus page", "network", "speech distribution", "downloads", "Digital Humanities"]
-license: "CC BY 4.0"
----
-
-
 # Front-end: Navigating DraCor
 
 ```{admonition} Chapter metadata
