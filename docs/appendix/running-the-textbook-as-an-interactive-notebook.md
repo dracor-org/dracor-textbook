@@ -13,7 +13,6 @@ license: "CC BY 4.0"
 :class: tip
 
 **Author:** Ingo Börner  
-**Version:** 0.1 (2026-11-11)  
 ```
 
 Chapter 5 and the self-tests of the DraCor Textbook contain Python code that you can run yourself. You can copy the code into your own Python environment, or you can open a page as a Jupyter notebook in the browser, without installing anything. Pages with runnable code have a rocket icon at the top. It offers two services:
