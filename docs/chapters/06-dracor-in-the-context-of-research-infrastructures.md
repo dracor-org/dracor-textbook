@@ -1,16 +1,3 @@
----
-title: "DraCor in the Context of Research Infrastructures"
-myst:
-  substitutions:
-    chap_title: "DraCor in the Context of Research Infrastructures"
-author: "Ingo Börner"
-date: "2026-09-14"
-description: "This chapter explores DraCor as a research infrastructure: its components, its community and its place in the European Digital Humanities landscape. We then set up a local DraCor instance using Docker, load a corpus and connect it to the tools we learned in previous chapters."
-keywords: ["DraCor", "Docker", "infrastructure", "reproducibility", "eXist-db", "XQuery", "containers", "tactical infrastructure", "CLS INFRA"]
-license: "CC BY 4.0"
----
-
-
 # DraCor in the Context of Research Infrastructures
 
 ```{admonition} Chapter metadata

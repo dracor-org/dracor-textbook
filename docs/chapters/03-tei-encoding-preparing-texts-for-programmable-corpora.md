@@ -1,17 +1,3 @@
----
-title: "TEI Encoding: Preparing Texts for Programmable Corpora"
-myst:
-  substitutions:
-   chap_title: "TEI Encoding"
-authors: "Julia Jennifer Beine; Daniil Skorinkin"
-date: "2026-11-23"
-description: "In this chapter, we introduce the basics of encoding dramatic texts in eXtensible Markup Language (XML) for DraCor, following the Guidelines for Electronic Text Encoding and Interchange by the Text Encoding Initiative (TEI)."
-keywords: ["TEI Encoding", "TEI", "XML", "Programmable Corpora", "DraCor schema"]
-licence: "CC BY 4.0"
-licence link: "https://creativecommons.org/licenses/by/4.0/"
----
-
-
 # TEI Encoding: Preparing Texts for Programmable Corpora
 
 ```{admonition} Chapter metadata

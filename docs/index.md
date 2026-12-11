@@ -1,8 +1,3 @@
----
-title: "DraCor Textbook"
----
-
-
 # DraCor Textbook
 
 The **DraCor Textbook** is an Open Educational Resource (OER) that introduces learners to working with Programmable Corpora in DraCor.

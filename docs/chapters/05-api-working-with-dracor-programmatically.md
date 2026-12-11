@@ -8,15 +8,6 @@ kernelspec:
   display_name: Python 3
   language: python
   name: python3
-title: "API: Working with DraCor Programmatically"
-myst:
-  substitutions:
-    chap_title: "API"
-author: "Ingo Börner"
-date: "2026-04-01"
-description: "This chapter introduces the DraCor API as the programmatic interface to the drama corpora of DraCor. Starting from the interactive Swagger UI documentation, we explore the identifier system of the API, learn to read JSON responses and progress from browser-based exploration to Python scripting with requests and PyDraCor."
-keywords: ["DraCor", "API", "REST", "JSON", "PyDraCor", "Swagger", "OpenAPI", "Programmable Corpora"]
-license: "CC BY 4.0"
 ---
 
 
